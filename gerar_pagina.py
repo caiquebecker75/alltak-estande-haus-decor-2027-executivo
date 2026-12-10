@@ -7,15 +7,18 @@ REL = "https://github.com/caiquebecker75/alltak-estande-haus-decor-2027-executiv
 e = html.escape
 mb = lambda p: f"{os.path.getsize(p) / 1e6:.0f} MB".replace(".", ",") if os.path.getsize(p) > 1e6 else f"{os.path.getsize(p) / 1e3:.0f} kB"
 R = os.path.join(AQUI, "_release")
+IX = json.load(open(os.path.join(EXE, "completo", "_indice.json"), encoding="utf-8"))
+CPL = IX["completo"]
+PARTES = "".join(f"<a class='doc parte' href='{REL}{x['arquivo']}'><b>Parte {x['n']} · {e(x['titulo'])}</b><span>para {e(x['quem'])}</span><small>{x['paginas']} páginas · PDF {mb(os.path.join(R, x['arquivo']))}</small></a>" for x in IX["partes"])
 
 cad = []
 for c, x in D["cadernos"].items():
     if c == "AK00": continue
     f = f"{c}_executivo_R00.pdf"
-    extra = " · opção B, fora da soma" if c == "AK03" else (" · opção A" if c == "AK02" else "")
+    extra = " · opção B" if c == "AK03" else (" · opção A" if c == "AK02" else (" · executado pela montadora" if c == "AK12" else ""))
     peso = f"{x['massa']:,.0f}".replace(",", ".")
-    cad.append(f"<a class='cad' href='{REL}{f}'><b>{c}</b><span>{e(x['nome'])}</span><small>{x['qtd']} un. · {peso} kg cada · {x['folhas']} folhas{extra} · PDF {mb(os.path.join(R, f))}</small></a>")
-g = dict(nome="Caderno geral: implantação, elevações, suspensão, elétrica, comunicação visual e montagem", folhas=json.load(open(os.path.join(EXE, "AK00", "_resumo.json")))["folhas"])
+    cad.append(f"<a class='cad' href='{REL}{f}'><b>{c}</b><span>{e(x['nome'])}</span><small>{x['qtd']} un.{(' · ' + peso + ' kg cada') if c != 'AK12' else ''} · {x['folhas']} folhas{extra} · PDF {mb(os.path.join(R, f))}</small></a>")
+g = dict(nome="Caderno geral: implantação, elevações, suspensão, iluminação, engenharia elétrica, portas e ferragens, comunicação visual e montagem", folhas=json.load(open(os.path.join(EXE, "AK00", "_resumo.json")))["folhas"])
 
 DOCS = [
     ("Memorial descritivo", "Alltak_Memorial_Descritivo_R00_MINUTA.docx", "o estande, as 2 opções de testeira, peças, materiais, quem faz o quê, acessibilidade e segurança"),
@@ -65,22 +68,24 @@ footer{{text-align:center;color:var(--cinza);font-size:13px;padding:30px}}@media
 <header><div class="hd"><img src="img/alltak.png" alt="Alltak"><img class="l75" src="img/logo-75lab.png" alt="75 LAB">
 <h1>Estande Alltak · Haus Decor 2027<br>Projeto executivo</h1><p>Ilha de 12 x 7 m (84 m²), lote B02, pavilhão 8, São Paulo Expo · revisão R00 de 10/12/2026</p></div></header>
 <main>
-<div class="kpi"><div><b>{len(D['cadernos']) + 1}</b><span>cadernos técnicos (AK00 a AK11)</span></div><div><b>{sum(x['folhas'] for x in D['cadernos'].values()) + g['folhas']}</b><span>folhas A2 cotadas</span></div>
+<div class="kpi"><div><b>{len(D['cadernos']) + 1}</b><span>cadernos técnicos (AK00 a AK12)</span></div><div><b>{sum(x['folhas'] for x in D['cadernos'].values()) + g['folhas']}</b><span>folhas A2 cotadas</span></div>
 <div><b>2 opções</b><span>de testeira: MDF ({n(mA)} kg) ou tecido ({n(mB)} kg)</span></div><div><b>{n(EL['total_tipico'] / 1000, 1)} kW</b><span>de carga típica; pedir 12 kVA trifásico</span></div>
 <div><b>0</b><span>interferências entre as peças no estande montado</span></div></div>
 
-<h2>Executivo completo</h2><p class="sub">Todos os cadernos em um arquivo, na ordem de leitura, e o caderno geral com implantação, elevações, suspensão, elétrica, comunicação visual e montagem.</p>
-<div class="grid"><a class="big" href="{REL}Estande-Alltak-HausDecor2027_executivo-completo_R00.pdf"><b>Executivo completo R00</b><span>AK00 a AK11 em um só PDF</span><small>PDF {mb(os.path.join(R, 'Estande-Alltak-HausDecor2027_executivo-completo_R00.pdf'))} · arquivo grande, pode demorar</small></a>
-<a class="cad" href="{REL}AK00_executivo_R00.pdf"><b>AK00</b><span>{e(g['nome'])}</span><small>{g['folhas']} folhas · PDF {mb(os.path.join(R, 'AK00_executivo_R00.pdf'))}</small></a></div>
+<h2>Documento completo</h2><p class="sub">Tudo em um só arquivo, na ordem de leitura: renders, os 13 cadernos técnicos (AK00 a AK12, com o piso), os documentos técnicos, a lista consolidada de materiais e a lista das artes. Marcadores por seção e por folha.</p>
+<div class="grid"><a class="big" href="{REL}{CPL['arquivo']}"><b>Baixar o documento completo</b><span>projeto executivo R00, {CPL['paginas']} páginas</span><small>PDF {mb(os.path.join(R, CPL['arquivo']))}</small></a></div>
+
+<h2>Baixar só uma parte</h2><p class="sub">Recortes do documento completo para cada fornecedor, com as mesmas páginas. Cada página leva na margem de baixo o número dela no documento completo, então todos falam da mesma página.</p>
+<div class="grid">{PARTES}</div>
 
 <h2>As duas opções de testeira</h2><p class="sub">Mesma medida (4,0 x 2,5 x 1,0 m), mesmo quadro de luz e os mesmos 4 pontos de suspensão. Muda a casca.</p>
 <div class="op"><figure><img src="img/camera27.webp" alt="Testeira em MDF"><figcaption><b>Opção A · MDF</b> (AK02): painéis caixão com o filme Alltak e logo em relevo nas 4 faces. {n(mA)} kg cada.</figcaption></figure>
 <figure><img src="img/tecido_camera27.webp" alt="Testeira em tecido"><figcaption><b>Opção B · tecido tensionado</b> (AK03): quadro de alumínio com tecido sublimado. {n(mB)} kg cada.</figcaption></figure></div>
 
-<h2>Cadernos das peças</h2><p class="sub">Cada caderno traz vistas cotadas, explodida, detalhes, planificados, plano de corte, verificação estrutural e montagem.</p>
-<div class="grid">{''.join(cad)}</div>
+<h2>Por caderno</h2><p class="sub">Cada caderno recortado do documento completo: vistas cotadas, explodida, detalhes, planificados, plano de corte, verificação estrutural e montagem.</p>
+<div class="grid"><a class="cad" href="{REL}AK00_executivo_R00.pdf"><b>AK00</b><span>{e(g['nome'])}</span><small>{g['folhas']} folhas · PDF {mb(os.path.join(R, 'AK00_executivo_R00.pdf'))}</small></a>{''.join(cad)}</div>
 
-<h2>Documentos técnicos</h2><p class="sub">Memoriais, dados para ART e RRT, pedido de pontos, conferência do manual e plano de montagem.</p>
+<h2>Documentos técnicos editáveis</h2><p class="sub">Os mesmos documentos que estão no documento completo, em Word e Excel, para os responsáveis técnicos completarem e assinarem.</p>
 <div class="grid">{docs}</div>
 <div class="aviso"><b>Minutas.</b> Os memoriais e as fichas de ART e RRT foram preparados pela 75 LAB com os números do executivo para os responsáveis técnicos (projeto, execução, montadora, GL Events e eletricista) revisarem, completarem e assinarem. Não são laudo, ART nem RRT. Piso, paredes da cozinha e do depósito, reforços, cabos de aço e pontos de rigging são dimensionados pelo engenheiro da montadora e da GL Events.</div>
 

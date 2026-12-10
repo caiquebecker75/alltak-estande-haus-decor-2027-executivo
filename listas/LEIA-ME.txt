@@ -6,13 +6,13 @@ O QUE É
   Ilha de 12,00 x 7,00 m (84 m²), lote B02, pavilhão 8 do São Paulo Expo: bancada de aplicação no meio, 4 cantos em praticável (parede Freijó com vitrine,
   móvel com TV, pia com armário, geladeira), bar em trapézio, 5 expositores Revest Fácil no fundo, cozinha e depósito da montadora e 2 testeiras suspensas de
   4,0 x 2,5 x 1,0 m em 2 opções: A em MDF (caderno AK02) e B em tecido tensionado (caderno AK03). Posição, luz e pontos de suspensão são os mesmos nas 2 opções.
-  322 folhas A2 em 12 cadernos. Cada número sai da lista de componentes de cada peça (executivo/fontes/AK0x.py).
+  372 folhas A2 em 13 cadernos. Cada número sai da lista de componentes de cada peça (executivo/fontes/AK0x.py).
 
 POR ONDE COMEÇAR
   Estande-Alltak-HausDecor2027_executivo-completo_R00.pdf ... todos os cadernos num PDF só, com marcadores por caderno e por folha
   Estande-Alltak-HausDecor2027_lista-consolidada_R00.xlsx ... resumo, todos os materiais, todos os componentes e todas as pendências
   AK00/ ... caderno geral: implantação, elevações, pontos de suspensão, elétrica, comunicação visual, quem faz o quê, montagem, comparativo
-  AK01/ a AK11/ ... um caderno por peça, cada um com PDF, folhas em DXF e PDF, facas 1:1, nesting 1:1, planilha e LEIA-ME próprio
+  AK01/ a AK12/ ... um caderno por peça, cada um com PDF, folhas em DXF e PDF, facas 1:1, nesting 1:1, planilha e LEIA-ME próprio
   documentos/ ... memoriais (descritivo, de cálculo, elétrico), dados para ART/RRT, pedido de pontos à GL Events, conferência do manual e plano de montagem
 
 CADERNOS
@@ -25,7 +25,7 @@ CADERNOS
   AK04 · Canto da parede Freijó e vitrine
         1 un. · 33 folhas · 312 kg por unidade
   AK05 · Canto do móvel e TV
-        1 un. · 32 folhas · 232 kg por unidade
+        1 un. · 31 folhas · 234 kg por unidade
   AK06 · Canto da pia
         1 un. · 36 folhas · 297 kg por unidade
   AK07 · Canto da geladeira
@@ -35,9 +35,11 @@ CADERNOS
   AK09 · Expositor Revest Fácil de chão
         5 un. · 27 folhas · 26 kg por unidade
   AK10 · Marcenaria da cozinha e estantes do depósito
-        1 un. · 27 folhas · 224 kg por unidade
+        1 un. · 29 folhas · 224 kg por unidade
   AK11 · Logos em relevo e painel mostruário
         1 un. · 21 folhas · 34 kg por unidade
+  AK12 · Piso do estande
+        1 un. · 45 folhas · 1818 kg por unidade
 
 TESTEIRA: AS 2 OPÇÕES
   A · MDF (AK02): caixa de painéis de MDF com filme Alltak, logo em relevo; 280 kg cada.
@@ -46,7 +48,7 @@ TESTEIRA: AS 2 OPÇÕES
 
 
 VERIFICAÇÕES FEITAS
-  Interferência entre todas as peças do estande montado: 1708 pares de sólidos medidos, 0 interferências entre peças.
+  Interferência entre todas as peças do estande montado: 2648 pares de sólidos medidos, 0 interferências entre peças.
   Flecha (com fluência no MDF), tombamento, ligações e regras de fabricação: ver a folha de verificação e o LEIA-ME de cada caderno.
   AK01: flecha passa, tombamento passa, interferencia passa, ligacoes passa, dfm passa
   AK02: flecha passa, tombamento passa, interferencia passa, ligacoes passa, dfm passa
@@ -59,6 +61,7 @@ VERIFICAÇÕES FEITAS
   AK09: flecha passa, tombamento passa, interferencia passa, ligacoes passa, dfm passa
   AK10: flecha passa, tombamento passa, interferencia passa, ligacoes passa, dfm passa
   AK11: flecha passa, tombamento passa, interferencia passa, ligacoes passa, dfm passa
+  AK12: flecha passa, tombamento passa, interferencia passa, ligacoes passa, dfm passa
   Todos os DXF de folha, faca e nesting foram convertidos no LibreCAD (dxf2pdf) sem erro.
 
 LIMITE DO QUE A 75 LAB CALCULA
@@ -88,7 +91,7 @@ DECISÕES E PENDÊNCIAS GERAIS (antes de produzir)
   - Testeira: o cliente escolhe a opção A (MDF, 280 kg cada) ou B (tecido, 120 kg cada). Posição, luz e pontos de suspensão são os mesmos.
   - Suspensão: o pavilhão 8 pode proibir estrutura aérea (manual recebido é do pavilhão 7). Pedir à GL Events os 8 pontos com 30 dias de antecedência, com termo de responsabilidade e projeto com ART/RRT. Se não liberar, as testeiras sobem em 4 colunas cada (outro projeto).
   - Manual do expositor do pavilhão 8: altura, suspensão, energia, horários de montagem e desmontagem.
-  - Piso: piso elevado de 100 (cabos escondidos) ou piso de 20 com canaleta de piso: decisão do cliente com a montadora. Nos 2 casos, chapa lisa laqueada para o adesivo Alltak.
+  - Piso: tablado de 100 detalhado no caderno AK12 (grelha de MDF 18, tampo de MDF 25 laqueado liso para o adesivo, rampa de 1.800 x 1.200 na frente): a montadora executa e o RT dela confirma.
   - Adesivos: a Alltak define o adesivo da área de mármore claro do piso (a linha Piso Decor não tem mármore claro) e confirma com amostra os 3 equivalentes (Azul Boreal 977KF29, Mármore Nero 977D64, Mármore Lunare Fosco 977D86) e o Deck Valência 977TP74 do piso.
   - Adesivo Alltak: a Alltak confirma o adesivo do piso (próprio para tráfego) e onde adesiva as peças da 75 LAB (recomendado: na fábrica, depois dos 7 dias de cura da laca; ou no pavilhão antes de montar).
   - Paredes da cozinha na divisa recuadas 50 (face de fora em X 11.950 e Y 6.950) para os logos em relevo não passarem da linha da área.
@@ -123,7 +126,7 @@ PENDÊNCIAS POR PEÇA
   AK08 · Balcão do bar em trapézio
     - Modelo e potência da máquina de espresso (o 3D usa uma de 2 grupos); se tem reservatório (o estande não tem ponto de água).
   AK09 · Expositor Revest Fácil de chão
-    - Artes de produção no Drive da Alltak (ALL033, display de chão, V2): conferir medidas finais com este executivo antes de imprimir.
+    - Artes de produção no Drive da Alltak (ALL033, display de chão, segunda versão do arquivo): conferir medidas finais com este executivo antes de imprimir.
     - Se a Alltak já tiver esses displays prontos, este caderno serve só para conferir e posicionar.
   AK10 · Marcenaria da cozinha e estantes do depósito
     - Montadora: reforço na parede divisória da cozinha para o aéreo, o avental e as estantes (posição e carga em AK00).
@@ -132,6 +135,11 @@ PENDÊNCIAS POR PEÇA
     - Vetores oficiais (.ai ou .pdf) dos logos Alltak, Alltak Revest Fácil (horizontal e vertical) e Alltak Decor; só há PNG no projeto.
     - Validação dos logos nas paredes de divisa e nas testeiras pela organizadora (manual do expositor).
     - Arte do painel mostruário AK11-10 e as amostras que vão coladas nele.
+  AK12 · Piso do estande
+    - Montadora: confirmar o piso (tablado de 100, este caderno) e a fixação das paredes da cozinha e do depósito sobre ele; o RT dela confirma a grelha com a carga de público de 3 kN/m².
+    - Manual do expositor do Haus Decor 2027: altura máxima de tablado e exigência de rampa (aqui: 100 e 1 rampa).
+    - RT da montadora: dispensa de corrimão na rampa (desnível de 100 com 1.200 de projeção) e sinalização da borda do piso.
+    - Alltak: adesivo de piso da área de mármore claro e adesivo do tampo da rampa (o mesmo do piso, de alto tráfego).
 
 COMO GERAR DE NOVO (depois de alterar uma fonte)
   cd executivo
