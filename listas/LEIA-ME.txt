@@ -1,0 +1,139 @@
+ESTANDE ALLTAK · HAUS DECOR 2027 · EXECUTIVO TÉCNICO DE PRODUÇÃO R00 · 10/12/2026
+Cliente: Alltak · Projeto e executivo: 75 LAB
+====================================================================================================
+
+O QUE É
+  Ilha de 12,00 x 7,00 m (84 m²), lote B02, pavilhão 8 do São Paulo Expo: bancada de aplicação no meio, 4 cantos em praticável (parede Freijó com vitrine,
+  móvel com TV, pia com armário, geladeira), bar em trapézio, 5 expositores Revest Fácil no fundo, cozinha e depósito da montadora e 2 testeiras suspensas de
+  4,0 x 2,5 x 1,0 m em 2 opções: A em MDF (caderno AK02) e B em tecido tensionado (caderno AK03). Posição, luz e pontos de suspensão são os mesmos nas 2 opções.
+  321 folhas A2 em 12 cadernos. Cada número sai da lista de componentes de cada peça (executivo/fontes/AK0x.py).
+
+POR ONDE COMEÇAR
+  Estande-Alltak-HausDecor2027_executivo-completo_R00.pdf ... todos os cadernos num PDF só, com marcadores por caderno e por folha
+  Estande-Alltak-HausDecor2027_lista-consolidada_R00.xlsx ... resumo, todos os materiais, todos os componentes e todas as pendências
+  AK00/ ... caderno geral: implantação, elevações, pontos de suspensão, elétrica, comunicação visual, quem faz o quê, montagem, comparativo
+  AK01/ a AK11/ ... um caderno por peça, cada um com PDF, folhas em DXF e PDF, facas 1:1, nesting 1:1, planilha e LEIA-ME próprio
+  documentos/ ... memoriais (descritivo, de cálculo, elétrico), dados para ART/RRT, pedido de pontos à GL Events, conferência do manual e plano de montagem
+
+CADERNOS
+  AK01 · Bancada de aplicação
+        1 un. · 39 folhas · 476 kg por unidade
+  AK02 · Testeira suspensa · opção A em MDF
+        2 un. · 27 folhas · 280 kg por unidade
+  AK03 · Testeira suspensa · opção B em tecido
+        2 un. · 15 folhas · 120 kg por unidade
+  AK04 · Canto da parede Freijó e vitrine
+        1 un. · 33 folhas · 312 kg por unidade
+  AK05 · Canto do móvel e TV
+        1 un. · 32 folhas · 232 kg por unidade
+  AK06 · Canto da pia
+        1 un. · 36 folhas · 297 kg por unidade
+  AK07 · Canto da geladeira
+        1 un. · 23 folhas · 254 kg por unidade
+  AK08 · Balcão do bar em trapézio
+        1 un. · 23 folhas · 210 kg por unidade
+  AK09 · Expositor Revest Fácil de chão
+        5 un. · 27 folhas · 26 kg por unidade
+  AK10 · Marcenaria da cozinha e estantes do depósito
+        1 un. · 27 folhas · 224 kg por unidade
+  AK11 · Logos em relevo e painel mostruário
+        1 un. · 21 folhas · 34 kg por unidade
+
+TESTEIRA: AS 2 OPÇÕES
+  A · MDF (AK02): caixa de painéis de MDF com filme Alltak, logo em relevo; 280 kg cada.
+  B · tecido (AK03): quadro de alumínio com fronha de tecido sublimado e blackout, logo impresso; 120 kg cada.
+  As 2 usam o mesmo quadro de luz de metalon 50 x 50 (18 spots e 10 refletores) e os mesmos 4 pontos de suspensão nos pontos de Bessel.
+
+
+VERIFICAÇÕES FEITAS
+  Interferência entre todas as peças do estande montado: 1708 pares de sólidos medidos, 0 interferências entre peças.
+  Flecha (com fluência no MDF), tombamento, ligações e regras de fabricação: ver a folha de verificação e o LEIA-ME de cada caderno.
+  AK01: flecha passa, tombamento passa, interferencia passa, ligacoes passa, dfm passa
+  AK02: flecha passa, tombamento passa, interferencia passa, ligacoes passa, dfm passa
+  AK03: flecha passa, tombamento passa, interferencia passa, ligacoes passa, dfm passa
+  AK04: flecha passa, tombamento passa, interferencia passa, ligacoes passa, dfm passa
+  AK05: flecha passa, tombamento passa, interferencia passa, ligacoes passa, dfm passa
+  AK06: flecha passa, tombamento passa, interferencia passa, ligacoes passa, dfm passa
+  AK07: flecha passa, tombamento passa, interferencia passa, ligacoes passa, dfm passa
+  AK08: flecha passa, tombamento passa, interferencia passa, ligacoes passa, dfm passa
+  AK09: flecha passa, tombamento passa, interferencia passa, ligacoes passa, dfm passa
+  AK10: flecha passa, tombamento passa, interferencia passa, ligacoes passa, dfm passa
+  AK11: flecha passa, tombamento passa, interferencia passa, ligacoes passa, dfm passa
+  Todos os DXF de folha, faca e nesting foram convertidos no LibreCAD (dxf2pdf) sem erro.
+
+LIMITE DO QUE A 75 LAB CALCULA
+  A 75 LAB calcula as peças que fabrica. Piso, paredes da cozinha e do depósito, reforços, cabos de aço, manilhas e pontos de rigging são da montadora e da GL Events:
+  o executivo dá posição, medida e carga, e o engenheiro deles dimensiona e emite a ART. Os documentos técnicos são minutas para o responsável técnico assinar.
+
+CHECKLIST DE ENTREGA (padrão 75 LAB)
+  [x] Capa com renders, medidas e revisão em cada caderno
+  [x] Vistas gerais cotadas e explodida com balões e lista de peças
+  [x] Conjuntos soldados e montados; estrutura tubular com corte linear
+  [x] Planificado 1:1 de cada peça em DXF R2018
+  [x] Plano de corte por chapa; corte linear de tubo
+  [ ] Artes finais 1:1 em CMYK: NÃO ENTREGUES. Faltam os vetores oficiais dos logos; a folha de comunicação do AK00 lista cada arte e a medida final
+  [x] Verificação estrutural escrita em cada caderno
+  [x] Interferência zero entre sólidos, por peça e no estande inteiro
+  [x] DXF conferidos no LibreCAD
+  [x] Lista de materiais em xlsx; LEIA-ME por caderno e geral
+  [x] Textos em português, sem travessão
+  [x] Bloco quem faz o quê (AK00)
+
+NÃO FOI FEITO NESTE EXECUTIVO
+  - Artes finais para impressão (ver acima).
+  - Projeto e ART do piso, das paredes da montadora, do rigging e da instalação elétrica final (responsáveis técnicos de cada um).
+  - Prova física: nada foi cortado nem montado; as conferências de prova estão no LEIA-ME de cada caderno.
+
+DECISÕES E PENDÊNCIAS GERAIS (antes de produzir)
+  - Testeira: o cliente escolhe a opção A (MDF, 280 kg cada) ou B (tecido, 120 kg cada). Posição, luz e pontos de suspensão são os mesmos.
+  - Suspensão: o pavilhão 8 pode proibir estrutura aérea (manual recebido é do pavilhão 7). Pedir à GL Events os 8 pontos com 30 dias de antecedência, com termo de responsabilidade e projeto com ART/RRT. Se não liberar, as testeiras sobem em 4 colunas cada (outro projeto).
+  - Manual do expositor do pavilhão 8: altura, suspensão, energia, horários de montagem e desmontagem.
+  - Piso: piso elevado de 100 (cabos escondidos) ou piso de 20 com canaleta de piso: decisão do cliente com a montadora.
+  - Paredes da cozinha na divisa recuadas 50 (face de fora em X 11.950 e Y 6.950) para os logos em relevo não passarem da linha da área.
+  - Energia: contratar 12 kVA trifásico 380/220 V com a organizadora (mínimo de 10 kVA); a energia básica do lote é de 8,4 kVA.
+  - Vetores oficiais dos logos (só há PNG) e validação dos logos nas paredes de divisa e nas testeiras pela organizadora.
+  - Ponto de água: o estande não tem. Pia e cuba são de exposição; espresso com reservatório.
+  - Peso das bobinas e das caixas de estoque (as contas usam 8 kg por bobina de demonstração e 100 kg por prateleira de estante).
+
+PENDÊNCIAS POR PEÇA
+  AK01 · Bancada de aplicação
+    - Peso real da bobina cheia de 1.220 (estimado em 9 kg) e diâmetro externo do tubete (76 no 3D): confirmar com a Alltak.
+    - Logo da frente e do fundo do corpo (AK11): vetor oficial Revest Fácil.
+    - Ponto de energia no piso sob a bancada: depende da solução de piso da montadora (ver AK00).
+  AK02 · Testeira suspensa · opção A em MDF
+    - Suspensão: depende da autorização do São Paulo Expo / GL Events (pedido com 30 dias de antecedência da montagem, termo de responsabilidade e ART/RRT do projeto estrutural): ver dossiê de suspensão.
+    - Vetor oficial dos logos (Alltak Decor e Revest Fácil) para o relevo (AK11) e validação dos logos na testeira com a NürnbergMesse (manual do expositor).
+    - Escolha do cliente entre a opção A (este caderno) e a opção B em tecido (AK03).
+  AK03 · Testeira suspensa · opção B em tecido
+    - Suspensão: mesma autorização do São Paulo Expo / GL Events da opção A (ver dossiê de suspensão).
+    - Prova de cor da sublimação com o filme real (Kroma Forma Azul Petróleo e Freijó Toledo) antes da produção: tecido não reproduz o veio do filme como o filme.
+    - Escolha do cliente entre a opção A (AK02) e a opção B (este caderno).
+  AK04 · Canto da parede Freijó e vitrine
+    - Arte do painel de comunicação (A8) em alta, a partir do KV oficial.
+    - Confirmar com a Alltak os filmes Jateado Cristal (liso, fitas e listras) e quem aplica.
+  AK05 · Canto do móvel e TV
+    - Modelo da TV 50 pol. com a locadora (furação VESA e peso) e conteúdo da tela.
+    - Mesa lateral Noir: locadora a definir.
+  AK06 · Canto da pia
+    - Confirmar com o cliente que a pia é só de exposição (sem água). Se precisar de água, o ponto hidráulico é da montadora.
+  AK07 · Canto da geladeira
+    - Modelo, medidas e peso da geladeira envelopada (o 3D usa 700 x 700 x 1.830 e 75 kg); se fica ligada.
+  AK08 · Balcão do bar em trapézio
+    - Modelo e potência da máquina de espresso (o 3D usa uma de 2 grupos); se tem reservatório (o estande não tem ponto de água).
+  AK09 · Expositor Revest Fácil de chão
+    - Artes de produção no Drive da Alltak (ALL033, display de chão, V2): conferir medidas finais com este executivo antes de imprimir.
+    - Se a Alltak já tiver esses displays prontos, este caderno serve só para conferir e posicionar.
+  AK10 · Marcenaria da cozinha e estantes do depósito
+    - Montadora: reforço na parede divisória da cozinha para o aéreo, o avental e as estantes (posição e carga em AK00).
+    - Se as estantes do depósito forem da montadora ou locadas, este caderno só posiciona.
+  AK11 · Logos em relevo e painel mostruário
+    - Vetores oficiais (.ai ou .pdf) dos logos Alltak, Alltak Revest Fácil (horizontal e vertical) e Alltak Decor; só há PNG no projeto.
+    - Validação dos logos nas paredes de divisa e nas testeiras pela organizadora (manual do expositor).
+    - Arte do painel mostruário AK11-10 e as amostras que vão coladas nele.
+
+COMO GERAR DE NOVO (depois de alterar uma fonte)
+  cd executivo
+  <python> ferramentas/executivo.py AK0x --sem-artes     (a peça alterada)
+  <python> ferramentas/executivo.py AK00 --sem-artes     (sempre por último: refaz a interferência do estande)
+  <python> ferramentas/consolidar.py                  (PDF mestre, planilha e este LEIA-ME)
+  Revisão nova: mudar REV_PADRAO em fontes/ak_comum.py e guardar a anterior em _historico/.
