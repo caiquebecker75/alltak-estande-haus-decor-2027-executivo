@@ -6,7 +6,7 @@ O QUE É
   Ilha de 12,00 x 7,00 m (84 m²), lote B02, pavilhão 8 do São Paulo Expo: bancada de aplicação no meio, 4 cantos em praticável (parede Freijó com vitrine,
   móvel com TV, pia com armário, geladeira), bar em trapézio, 5 expositores Revest Fácil no fundo, cozinha e depósito da montadora e 2 testeiras suspensas de
   4,0 x 2,5 x 1,0 m em 2 opções: A em MDF (caderno AK02) e B em tecido tensionado (caderno AK03). Posição, luz e pontos de suspensão são os mesmos nas 2 opções.
-  321 folhas A2 em 12 cadernos. Cada número sai da lista de componentes de cada peça (executivo/fontes/AK0x.py).
+  322 folhas A2 em 12 cadernos. Cada número sai da lista de componentes de cada peça (executivo/fontes/AK0x.py).
 
 POR ONDE COMEÇAR
   Estande-Alltak-HausDecor2027_executivo-completo_R00.pdf ... todos os cadernos num PDF só, com marcadores por caderno e por folha
@@ -88,7 +88,9 @@ DECISÕES E PENDÊNCIAS GERAIS (antes de produzir)
   - Testeira: o cliente escolhe a opção A (MDF, 280 kg cada) ou B (tecido, 120 kg cada). Posição, luz e pontos de suspensão são os mesmos.
   - Suspensão: o pavilhão 8 pode proibir estrutura aérea (manual recebido é do pavilhão 7). Pedir à GL Events os 8 pontos com 30 dias de antecedência, com termo de responsabilidade e projeto com ART/RRT. Se não liberar, as testeiras sobem em 4 colunas cada (outro projeto).
   - Manual do expositor do pavilhão 8: altura, suspensão, energia, horários de montagem e desmontagem.
-  - Piso: piso elevado de 100 (cabos escondidos) ou piso de 20 com canaleta de piso: decisão do cliente com a montadora.
+  - Piso: piso elevado de 100 (cabos escondidos) ou piso de 20 com canaleta de piso: decisão do cliente com a montadora. Nos 2 casos, chapa lisa laqueada para o adesivo Alltak.
+  - Adesivos: a Alltak define o adesivo da área de mármore claro do piso (a linha Piso Decor não tem mármore claro) e confirma com amostra os 3 equivalentes (Azul Boreal 977KF29, Mármore Nero 977D64, Mármore Lunare Fosco 977D86) e o Deck Valência 977TP74 do piso.
+  - Adesivo Alltak: a Alltak confirma o adesivo do piso (próprio para tráfego) e onde adesiva as peças da 75 LAB (recomendado: na fábrica, depois dos 7 dias de cura da laca; ou no pavilhão antes de montar).
   - Paredes da cozinha na divisa recuadas 50 (face de fora em X 11.950 e Y 6.950) para os logos em relevo não passarem da linha da área.
   - Energia: contratar 12 kVA trifásico 380/220 V com a organizadora (mínimo de 10 kVA); a energia básica do lote é de 8,4 kVA.
   - Vetores oficiais dos logos (só há PNG) e validação dos logos nas paredes de divisa e nas testeiras pela organizadora.
@@ -106,11 +108,11 @@ PENDÊNCIAS POR PEÇA
     - Escolha do cliente entre a opção A (este caderno) e a opção B em tecido (AK03).
   AK03 · Testeira suspensa · opção B em tecido
     - Suspensão: mesma autorização do São Paulo Expo / GL Events da opção A (ver dossiê de suspensão).
-    - Prova de cor da sublimação com o filme real (Kroma Forma Azul Petróleo e Freijó Toledo) antes da produção: tecido não reproduz o veio do filme como o filme.
+    - Prova de cor da sublimação com o adesivo real (Kroma Forma Azul Petróleo 977KF11 e Freijó Toledo) antes da produção: tecido não reproduz o veio do adesivo como o adesivo.
     - Escolha do cliente entre a opção A (AK02) e a opção B (este caderno).
   AK04 · Canto da parede Freijó e vitrine
     - Arte do painel de comunicação (A8) em alta, a partir do KV oficial.
-    - Confirmar com a Alltak os filmes Jateado Cristal (liso, fitas e listras) e quem aplica.
+    - Confirmar com a Alltak os adesivos Cristal Jateado 977C01 (liso, fitas e listras) e quem aplica.
   AK05 · Canto do móvel e TV
     - Modelo da TV 50 pol. com a locadora (furação VESA e peso) e conteúdo da tela.
     - Mesa lateral Noir: locadora a definir.

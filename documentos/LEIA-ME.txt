@@ -10,6 +10,6 @@ Alltak_Dados_para_ART_RRT_MINUTA.docx ............. dados da obra e escopo de ca
 Alltak_Pedido_Pontos_Suspensao_GL_Events_MINUTA.docx  8 pontos com X, Y, Z e carga nas 2 opções
 Alltak_Conferencia_Manual_Expositor_R00.xlsx ....... cada exigência do manual e como o projeto atende
 Alltak_Plano_Montagem_Seguranca_CQ_R00.docx ........ sequência, segurança do trabalho, controle de qualidade e desmontagem
-Alltak_Dossie_Tecnico_Preliminar_R00.pdf ........... resumo, verificações e 15 folhas do executivo (geral e verificação de cada caderno)
+Alltak_Dossie_Tecnico_Preliminar_R00.pdf ........... resumo, verificações e 16 folhas do executivo (geral e verificação de cada caderno)
 
 Gerar de novo: exportar_dados.py (venv do executivo) e gerar_documentos.py (venv com docx e openpyxl).
