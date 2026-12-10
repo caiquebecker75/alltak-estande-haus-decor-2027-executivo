@@ -1,0 +1,31 @@
+MODELOS 3D ABERTOS · ESTANDE ALLTAK · HAUS DECOR 2027 · R00 · 10/12/2026
+==========================================================================================
+
+Há dois tipos de 3D nesta pasta. Os dois têm o estande inteiro, mas servem a coisas diferentes.
+
+1. STEP (engenharia e fabricação): pasta STEP
+   Sólidos exatos do executivo, em milímetros, os mesmos que geram as folhas, os DXF e a verificação estrutural.
+   Abre em SolidWorks, Fusion 360, Inventor, Rhino, AutoCAD 3D, FreeCAD, SketchUp (com importador STEP) e no software do CNC.
+
+   Estande-Alltak-HausDecor2027_3D_estande-montado_opcao-A.step
+       o estande montado na posição real (12.000 x 7.000 x 4.350 mm), com a testeira opção A,
+       cada item separado e nomeado: AK01 bancada, AK02 testeiras, AK04 a AK07 cantos, AK08 bar,
+       AK09 expositores, AK10 cozinha e depósito, AK12 piso, paredes da montadora, mobiliário locado e extintores.
+   AK01_3D.step a AK12_3D.step
+       um arquivo por caderno, na posição de fabricação, cada peça com o código da lista de materiais
+       (ex.: "AK06-10 - Parede marmore preto - pele de baixo"). AK03 é a testeira opção B (tecido).
+       AK11 traz os logos em relevo planificados, lado a lado.
+
+2. MODELO VISUAL (o 3D dos renders): pasta Blender
+   Mesma cena das imagens de apresentação, com materiais, texturas e artes aplicadas.
+   Serve para visualizar, fazer novas imagens e conferir a comunicação. Para medida de fabricação vale o executivo e o STEP.
+
+   ..._opcao-A-testeira-MDF.blend / ..._opcao-B-testeira-tecido.blend
+       arquivo do Blender (versão 5.1), com todas as texturas dentro do arquivo
+   ..._opcao-A-testeira-MDF.fbx / ..._opcao-B-testeira-tecido.fbx
+       para 3ds Max, Cinema 4D, Maya, Revit e SketchUp (com importador FBX); texturas embutidas
+   ..._opcao-A-testeira-MDF.glb / ..._opcao-B-testeira-tecido.glb
+       versão leve para girar e conferir: abre no Visualizador 3D do Windows, no Blender
+       e em qualquer visualizador de glTF/GLB na internet, sem instalar nada
+
+Se o STEP e o modelo visual divergirem em alguma medida, vale o executivo (documento completo, pasta 00).
