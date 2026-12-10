@@ -1,0 +1,18 @@
+ARTES DE PRODUÇÃO · ESTANDE ALLTAK · HAUS DECOR 2027 · R00 · 10/12/2026
+==========================================================================================
+
+fechadas/  PDF 1:1 para o fornecedor: cores em CMYK, faca em cor especial (CORTE_RELEVO, RECORTE_ADESIVO, RECORTE_PLOTTER, CORTE_COSTURA, CORTE) em sobreimpressão,
+           numa camada que não imprime, e marcas de corte. Ao lado, a prévia em PNG.
+abertas/   o mesmo em SVG com camadas (Illustrator, Corel ou Inkscape) e DXF R2018 só com as facas, para a CNC e a plotter.
+           imagens-de-origem/: KV, recortes usados no painel e no expositor, arquivos recebidos da Alltak e os scripts que montam os recortes.
+_fonte/    vetores extraídos do modelo 3D aprovado e os scripts do Blender que extraem (para refazer).
+
+Situação de cada arte: Alltak_Artes_de_Producao_R00.xlsx.
+
+IMPORTANTE
+- Logos: vetores da malha do 3D aprovado (vieram do SVG da marca). Conferir Pantone com o manual da Alltak antes de imprimir.
+- Painel de comunicação e expositores: as imagens de origem são do KV e do mockup (baixa resolução). Os PDF servem para aprovação e
+  posição; a agência da Alltak troca pelas imagens originais em alta (mínimo 100 dpi no tamanho final) antes de imprimir.
+- Tecido da testeira Revest Fácil (opção B): fundo Freijó provisório; falta o scan do filme Freijó Toledo em alta da Alltak.
+- Mostruário AK11-10: só gabarito; arte e amostras são da Alltak.
+- Filmes dos móveis (Kroma Forma, Revest Fácil, Krom Wood, Galícia, mármores): produto do catálogo Alltak, sem arte; quantidades nos cadernos.

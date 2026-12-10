@@ -32,6 +32,11 @@ SUSP = D["geral"]["susp"]; EL = D["geral"]["eletrica"]
 mA, mB = D["cadernos"]["AK02"]["massa"], D["cadernos"]["AK03"]["massa"]
 n = lambda v, k=0: f"{v:,.{k}f}".replace(",", "X").replace(".", ",").replace("X", ".")
 
+import glob
+_fe = sorted(f for f in os.listdir(os.path.join(AQUI, "artes", "fechadas")) if f.endswith(".pdf"))
+ARTES = "".join(f"<a class='doc' href='artes/fechadas/{f}'><b>{e(f[:-4].split('_')[0])}</b><span>{e(' '.join(f[:-4].split('_')[1:]).replace('-', ' '))}</span><small>PDF fechado · {mb(os.path.join(AQUI, 'artes', 'fechadas', f))}"
+                + (f" · <span style='display:inline'>aberto: </span>SVG e DXF" if os.path.exists(os.path.join(AQUI, 'artes', 'abertas', f[:-4] + '.svg')) else "") + "</small></a>" for f in _fe)
+RENDERS = "".join(f"<a href='renders/{f}'><img loading='lazy' src='renders/{f}' alt=''></a>" for f in sorted(os.listdir(os.path.join(AQUI, "renders"))))
 page = f"""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Alltak · Estande Haus Decor 2027 · Projeto executivo</title><meta name="robots" content="noindex">
 <style>
@@ -53,7 +58,7 @@ a.big{{background:var(--pet);color:#fff;border:0}}a.big small{{color:#cfe0ea}}
 .op{{display:grid;grid-template-columns:1fr 1fr;gap:12px}}.op figure{{margin:0;background:#fff;border:1px solid #e6ddd0;border-radius:10px;overflow:hidden}}
 .op img{{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}}.op figcaption{{padding:10px 14px;font-size:14px}}
 table{{border-collapse:collapse;width:100%;background:#fff;font-size:13px}}td,th{{border:1px solid #e6ddd0;padding:6px 8px;text-align:left}}th{{background:var(--paper)}}
-.aviso{{background:#fff4e5;border:1px solid #f0c98a;border-radius:10px;padding:14px 16px;font-size:14px;margin-top:14px}}
+\n.rend{{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}}.rend img{{width:100%;display:block;border-radius:6px}}\n.aviso{{background:#fff4e5;border:1px solid #f0c98a;border-radius:10px;padding:14px 16px;font-size:14px;margin-top:14px}}
 footer{{text-align:center;color:var(--cinza);font-size:13px;padding:30px}}@media(max-width:700px){{.op{{grid-template-columns:1fr}}}}
 </style></head><body>
 <header><div class="hd"><img src="img/alltak.png" alt="Alltak"><img class="l75" src="img/logo-75lab.png" alt="75 LAB">
@@ -87,6 +92,11 @@ footer{{text-align:center;color:var(--cinza);font-size:13px;padding:30px}}@media
 <a class="doc" href="{REL}Estande-Alltak-HausDecor2027_DXF-facas-e-nesting_R00.zip"><b>DXF de corte</b><span>facas 1:1 de cada peça e planos de corte por chapa</span><small>ZIP {mb(os.path.join(R, 'Estande-Alltak-HausDecor2027_DXF-facas-e-nesting_R00.zip'))}</small></a>
 <a class="doc" href="listas/LEIA-ME.txt"><b>LEIA-ME geral</b><span>como ler o executivo, ordem dos cadernos e pendências</span><small>TXT</small></a>
 {''.join(f"<a class='doc' href='listas/{c}_lista-materiais.xlsx'><b>Lista de materiais {c}</b><span>{e(x['nome'])}</span><small>XLSX</small></a>" for c, x in D['cadernos'].items() if os.path.exists(os.path.join(AQUI, 'listas', f'{c}_lista-materiais.xlsx')))}</div>
+<h2>Artes de produção</h2><p class="sub">Arquivos fechados (PDF 1:1 em CMYK com faca em cor especial) e abertos (SVG em camadas, DXF de corte e imagens de origem). A situação de cada arte está na planilha.</p>
+<div class="grid"><a class="doc" href="artes/Alltak_Artes_de_Producao_R00.xlsx"><b>Lista das artes</b><span>código, arquivo, medida, material, quantidade e situação</span><small>XLSX</small></a>
+<a class="doc" href="artes/LEIA-ME_artes.txt"><b>LEIA-ME das artes</b><span>como usar os arquivos e o que ainda falta da Alltak</span><small>TXT</small></a>
+{ARTES}</div>
+<h2>Renders</h2><div class="rend">{RENDERS}</div>
 </main><footer>75 LAB · Projeto executivo do estande Alltak para a Haus Decor 2027 · R00 de 10/12/2026</footer></body></html>"""
 assert not re.search(r"R\$|custo|pre[çc]o|or[çc]amento|—|–|\bR12\b|\bV2\b|\bV3\b", page, re.I), "texto proibido"
 open(os.path.join(AQUI, "index.html"), "w", encoding="utf-8").write(page)
